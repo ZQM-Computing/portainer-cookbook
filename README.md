@@ -27,6 +27,10 @@ A **Portainer cookbook** — container management with an API and UI. Queued in 
 
 Engineers who manage Docker hosts and stacks without living in the CLI.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
