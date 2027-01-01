@@ -31,6 +31,8 @@ Engineers who manage Docker hosts and stacks without living in the CLI.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For environments, stacks, backups, and access control, see [docs/operations-and-security.md](docs/operations-and-security.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
